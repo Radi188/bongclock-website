@@ -170,7 +170,7 @@ export default function PrivacyPolicy() {
             </p>
             <div className="mt-4 rounded-lg bg-gray-50 p-6">
               <p className="text-gray-700">
-                <strong>Email:</strong> privacy@bongclock.com
+                <strong>Email:</strong> crosscambodia@gmail.com
               </p>
               <p className="text-gray-700 mt-2">
                 <strong>Website:</strong> https://bongclock.com/contact
